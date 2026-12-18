@@ -305,5 +305,5 @@ def solve():
         return jsonify({"result": "Error"})
 
 if __name__ == '__main__':
-    print("\n🚀 Modern MathX Website is running! Open your browser and go to: http://127.0.0.1:5000\n")
+    print("\n🚀 Modern MathX Website is running! Open your browser and visit: http://127.0.0.1:5000\n")
     app.run(debug=True)
